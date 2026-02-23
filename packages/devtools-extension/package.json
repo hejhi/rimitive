@@ -43,8 +43,8 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "4.1.18",
-    "@types/chrome": "0.1.36",
-    "@types/react": "19.2.13",
+    "@types/chrome": "0.1.37",
+    "@types/react": "19.2.14",
     "@types/react-dom": "19.2.3",
     "@vitest/ui": "4.0.18",
     "@wxt-dev/module-react": "1.1.5",
